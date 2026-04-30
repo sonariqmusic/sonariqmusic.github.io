@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SONARIQ MUSIC | Your Music is an Asset</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;700&family=Cairo:wght@300;400;700&display=swap" rel="stylesheet">
+</head>
+<body class="lang-en">
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">SONARIQ<span>MUSIC</span></div>
+            <ul class="nav-links">
+                <li><a href="#home" data-en="Home" data-ar="الرئيسية">Home</a></li>
+                <li><a href="#roster" data-en="Artists" data-ar="الفنانون">Artists</a></li>
+                <li><a href="#portal" data-en="Artist Portal" data-ar="بوابة الفنان">Artist Portal</a></li>
+                <li><button id="lang-toggle" class="lang-btn">العربية</button></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="video-container">
+            <!-- Placeholder for Background Video -->
+            <div class="video-overlay"></div>
+            <img src="https://images.unsplash.com/photo-1514525253361-bee8718a74a7?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80" alt="Music Background" class="hero-bg">
+        </div>
+        <div class="hero-content">
+            <h1 data-en="Your Music is an Asset. We Protect It. The World Hears It." 
+                data-ar="موسيقاك هي أصل. نحن نحميها. العالم يسمعها.">
+                Your Music is an Asset. We Protect It. The World Hears It.
+            </h1>
+            <p data-en="Premium Music Distribution & Management" 
+               data-ar="توزيع وإدارة الموسيقى المتميزة">
+                Premium Music Distribution & Management
+            </p>
+            <a href="#portal" class="btn-gold" data-en="Join Us" data-ar="انضم إلينا">Join Us</a>
+        </div>
+    </section>
+
+    <!-- Platform Logos -->
+    <section class="platforms">
+        <div class="container">
+            <div class="platform-grid">
+                <div class="platform-item"><i class="fab fa-spotify"></i><span>Spotify</span></div>
+                <div class="platform-item"><i class="fab fa-youtube"></i><span>YouTube</span></div>
+                <div class="platform-item"><i class="fab fa-apple"></i><span>Apple Music</span></div>
+                <div class="platform-item"><i class="fab fa-deezer"></i><span>Deezer</span></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Artist Roster -->
+    <section id="roster" class="roster">
+        <div class="container">
+            <h2 class="section-title" data-en="Artist Roster" data-ar="قائمة الفنانين">Artist Roster</h2>
+            <div class="artist-grid">
+                <!-- Artist 1 -->
+                <div class="artist-card glass">
+                    <img src="https://images.unsplash.com/photo-1493225255756-d9584f8606e9?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Mustapha Zyan">
+                    <div class="artist-info">
+                        <h3>Mustapha Zyan</h3>
+                        <a href="#" class="btn-sm">Listen Now</a>
+                    </div>
+                </div>
+                <!-- Artist 2 -->
+                <div class="artist-card glass">
+                    <img src="https://images.unsplash.com/photo-1508700115892-45ecd05ae2ad?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Ahmed Chourouk">
+                    <div class="artist-info">
+                        <h3>Ahmed Chourouk</h3>
+                        <a href="#" class="btn-sm">Listen Now</a>
+                    </div>
+                </div>
+                <!-- Add more artists here -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Artist Portal Form -->
+    <section id="portal" class="portal">
+        <div class="container">
+            <div class="portal-box glass">
+                <h2 data-en="Artist Portal" data-ar="بوابة الفنان">Artist Portal</h2>
+                <p data-en="Submit your information to join SONARIQ MUSIC" 
+                   data-ar="أرسل معلوماتك للانضمام إلى سوناريق ميوزك">
+                   Submit your information to join SONARIQ MUSIC
+                </p>
+                <form action="https://formspree.io/f/your-id" method="POST" class="artist-form">
+                    <div class="form-group">
+                        <input type="text" name="name" placeholder="Full Name / الاسم الكامل" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" name="email" placeholder="Email / البريد الإلكتروني" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="url" name="youtube" placeholder="YouTube Channel Link / رابط قناة اليوتيوب" required>
+                    </div>
+                    <div class="form-group">
+                        <textarea name="message" placeholder="Tell us about your music / أخبرنا عن موسيقاك"></textarea>
+                    </div>
+                    <button type="submit" class="btn-gold" data-en="Submit Application" data-ar="إرسال الطلب">Submit Application</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 SONARIQ MUSIC. All Rights Reserved.</p>
+            <div class="social-links">
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-facebook"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
